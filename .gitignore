@@ -2,3 +2,7 @@
 /.vscode
 debug.log
 /node_modules
+# Build artifacts
+.pnpm-store
+dist
+target
